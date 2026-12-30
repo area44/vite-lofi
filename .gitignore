@@ -15,7 +15,7 @@ node_modules
 dist
 dist-ssr
 *.local
-tsconfig.tsbildinfo
+tsconfig.tsbuildinfo
 
 # Editor directories and files
 .DS_Store
