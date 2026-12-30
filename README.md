@@ -6,17 +6,17 @@ Some nice lofi music and a music player.
 
 ### Run on local
 
-Setup [Vite+](https://github.com/voidzero-dev/vite-plus) and [Node.js](https://nodejs.org), then follows this step:
+Setup [pnpm](https://pnpm.io) and [Node.js](https://nodejs.org), then follow these steps:
 
 ```bash
-vp install
-vp dev
+pnpm install
+pnpm dev
 ```
 
 Run formatting, linting, and type checks.
 
 ```bash
-vp check
+pnpm check
 ```
 
 ### Add Songs
